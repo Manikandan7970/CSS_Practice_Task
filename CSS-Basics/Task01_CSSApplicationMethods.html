@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Task01_style.css">
+    <title>CSS Application Methods Demo</title>
+    <style>
+        #internal-heading{
+            color: brown;
+            text-decoration: underline;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        .internal-para{
+            font-size:1.2em;
+            line-height: 24px;
+            color: rgb(198, 124, 12);
+            text-align: justify;
+        }
+        .tip-para{
+            background-color: rgb(170, 248, 248);
+            border: 1px solid black;
+            padding: 7px;
+            margin-top: 32px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <!--
+Task 01 - Apply Inline, Internal, and External CSS
+
+1. Create a page titled "CSS Application Methods Demo"
+2. Add Inline CSS section with heading, paragraph, and button styled using inline CSS
+3. Add Internal CSS section with subheading, 2 paragraphs, and info box styled using <style>
+4. Add External CSS section with heading, paragraph, list, and button styled using style.css
+
+Constraints:
+- Use all 3 CSS methods in one project
+- Inline CSS only in HTML elements
+- Internal CSS only inside <style>
+- External CSS only inside CSS file
+- No JavaScript
+-->
+     <main>
+        <div>
+        <h2 style=" color: rgb(179, 5, 5);
+        font-size: 32px; text-align: center;
+             ">Inline CSS Demonstration</h2>
+        <p style="color: rgb(4, 4, 149 ); background-color: aliceblue; padding: 16px;">This section demonstrates how inline CSS can be applied directly inside HTML elements using the style attribute. Inline CSS is useful for quick styling of individual elements, but it is not recommended for large projects because it becomes difficult to manage and reuse styles.</p>
+        <button style=" background-color: rgb(189, 250, 230); border: none;padding: 5px; border-radius: 5px; font-weight: 700;">Learn Inline CSS</button>
+     </div>
+
+     <div >
+        <h2 id="internal-heading">Internal CSS Demonstration</h2>
+        <p class="internal-para">Internal CSS is written inside the style tag within the head tag section of the HTML document. It is useful when you want to style a single page without creating a separate CSS file. </p>
+
+        <p class="internal-para">Using internal CSS helps keep styling separate from HTML content while still allowing all page-specific styles to stay inside one file. It is commonly used for small projects, demos, or practice pages.</p>
+
+        <p class="tip-para"><strong>CSS Tip:</strong> Internal CSS is a good choice for single-page practice tasks, but external CSS is better for multi-page websites and real-world projects because it improves reusability and maintainability.</p>
+     </div>
+
+     <div>
+        <h2 id="external-heading">External CSS Demonstration</h2>
+        <p class="external-para">External CSS is written in a separate .css file and linked to the HTML document using the link tag. It is the most professional and scalable way to style websites because one stylesheet can be reused across multiple pages and updated easily.</p>
+        <ul id="external-list">
+            <li>Reusable styles across multiple pages</li>
+            <li>Cleaner separation of structure and design</li>
+            <li>Easier maintenance and updates</li>
+            <li>Better consistency across the website</li>
+            <li>Preferred method in real-world projects</li>
+        </ul>
+        <button id="external-button">Explore External CSS</button>
+     </div>
+     </main>
+</body>
+</html>

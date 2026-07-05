@@ -1,0 +1,27 @@
+#external-heading{
+    color: blueviolet;
+    text-align: center;
+    font-size: 1.7em;
+    text-transform: uppercase;
+}
+.external-para{
+    background-color: rgb(196, 249, 232);
+    padding: 10px;
+    border-radius: 10px;
+}
+#external-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: rgb(234, 35, 78);
+    line-height: 1.6em;
+}
+
+#external-button{
+    margin-top: 16px;
+    background-color: aquamarine;
+    color: rgb(8, 8, 158);
+    padding: 5px;
+    border-radius: 5px;
+    cursor:pointer;
+}

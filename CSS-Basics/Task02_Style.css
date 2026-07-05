@@ -1,0 +1,51 @@
+body{
+    background-color: antiquewhite;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+nav{
+    background-color: rgb(241, 209, 209);
+    padding: 12px;
+}
+a{
+    color: rgb(9, 9, 220);
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 900;
+}
+a:hover{
+    color: rgb(5, 77, 53);
+}
+
+p{
+    line-height: 24px;
+    color: brown;
+}
+ul{
+    line-height: 24px;
+}
+
+button{
+    background-color: brown;
+    padding: 4px 12px 4px 12px;
+    border: 1px solid black;
+    border-radius: 2px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+form{
+    width: 300px;
+    padding: 16px;
+    margin: 16px;
+    border: 2px solid ;
+    border-radius: 7px;
+}
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
